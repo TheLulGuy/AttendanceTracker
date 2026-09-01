@@ -16,7 +16,7 @@ function buildGrid(year, month) {
 }
 
 export default function WebDatePicker({ visible, value, onChange, onClose }) {
-  const selected = parseDate(value);
+  const selected = parseDate(value || fmt(new Date()));
   const [year, setYear] = useState(selected.getFullYear());
   const [month, setMonth] = useState(selected.getMonth());
 
